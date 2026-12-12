@@ -1,2 +1,2 @@
 # Hospital-IAM-Lab
-Simulated Hospital Management Personal Lab: Entra ID, ServiceNow
+Simulated Hospital Management Access Personal Lab: Entra ID, ServiceNow
